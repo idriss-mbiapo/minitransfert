@@ -1,0 +1,41 @@
+# Miscellaneous
+*.class
+*.lock
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+
+# IntelliJ
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Flutter/Dart
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+
+# Flutter (iOS)
+ios/Pods/
+ios/Flutter/App.framework
+ios/Flutter/engine.xcframework
+
+# Flutter (Android)
+android/app/build/
+android/build/
+android/.gradle/
+
+# Secrets
+*.keystore
+key.properties
