@@ -28,9 +28,10 @@ Pour lancer le projet complet, suivez ces étapes :
     git clone <url-du-depot>
     cd minitransfert
     ```
-## Auteur
-
-*   **Idriss Cabrel MBIAPO NZEPA**
 2.  **Configurez et lancez le Backend** : Suivez les instructions dans le fichier [backend/README.md](./backend/README.md).
 
 3.  **Configurez et lancez l'application Mobile** : Suivez les instructions dans le fichier [mobile/README.md](./mobile/README.md).
+
+## Auteur
+
+*   **Idriss Cabrel MBIAPO NZEPA**
